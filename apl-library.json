@@ -1,20 +1,20 @@
 {
-  "name": "xendpalmagic",
-  "package": "xendpalmagic",
-  "version": "1.0.0",
-  "title": "مكتبة xendpalmagic — مكتبة xendpalmagic للغة APL للغة APL",
-  "description": "مكتبة xendpalmagic للغة APL. كلمات عربية للغة APL تلف حزمة xendpalmagic.",
-  "entry": "xendpalmagic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xendpalmagic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xendpalmagic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xendpalmagic"
+ "name": "xendpalmagic",
+ "package": "xendpalmagic",
+ "version": "1.0.0",
+ "title": "مكتبة xendpalmagic للغة APL",
+ "description": "مكتبة xendpalmagic للغة APL. كلمات عربية للغة APL تلف حزمة xendpalmagic.",
+ "entry": "xendpalmagic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xendpalmagic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xendpalmagic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xendpalmagic"
 }
