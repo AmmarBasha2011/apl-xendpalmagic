@@ -3,7 +3,7 @@
  "package": "xendpalmagic",
  "version": "1.0.0",
  "title": "مكتبة xendpalmagic للغة APL",
- "description": "مكتبة xendpalmagic للغة APL. كلمات عربية للغة APL تلف حزمة xendpalmagic.",
+ "description": "كشف أنواع الملفات من بصماتها بأسماء عربية: التوقيعات والمطابقة.",
  "entry": "xendpalmagic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
